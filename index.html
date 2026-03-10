@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Shannu!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background lights animation -->
+    <div class="background-lights">
+        <div class="light-orb orb-1"></div>
+        <div class="light-orb orb-2"></div>
+        <div class="light-orb orb-3"></div>
+    </div>
+
+    <!-- MAIN BACKGROUND PHOTO PLACEHOLDER -->
+    <!-- Add his photo URL in the style.css under .main-bg -->
+    <div class="main-bg"></div>
+
+    <!-- LOGIN SCREEN -->
+    <div id="login-container">
+        <div class="glass-panel login-box">
+            <h1>Welcome</h1>
+            <p>Enter the secret code to unlock your gift</p>
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" autocomplete="off">
+            </div>
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" autocomplete="new-password">
+            </div>
+            <button onclick="checkLogin()" class="glow-btn">Unlock Gift 🎁</button>
+            <p id="error-msg" class="error"></p>
+            <p class="hint">(Hint: user: shannu | pass: 1234)</p>
+        </div>
+    </div>
+
+    <!-- MAIN PORTFOLIO CONTENT (Hidden initially) -->
+    <div id="main-content" class="hidden">
+        
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero-section">
+            <div class="hero-content fade-in">
+                <h2 class="pre-title">Happy Birthday</h2>
+                <h1 class="glow-text title-name">NANDYALA LAKSHMI<br>SHANMUKHA REDDY</h1>
+            </div>
+            <div class="scroll-indicator fade-in delay-2">
+                <p>Scroll down</p>
+                <div class="arrow">↓</div>
+            </div>
+        </section>
+
+        <!-- MESSAGE SECTION -->
+        <section class="message-section">
+            <div class="glass-panel message-card slide-up fade-in">
+                <h2 class="message-title">My Dearest ShannuMukku,</h2>
+                <div class="message-body">
+                    <p>Wishing you the happiest and most wonderful of birthdays! 🎂🎉</p>
+                    <p class="highlight-text">I am so incredibly <strong>sorry for not coming to your birthday.</strong></p>
+                    <p>Even though I couldn't be there in person to celebrate with you, my heart is right there with you. You are growing up to be such an amazing person, and I wanted to make something special just for you to show how much you mean to me.</p>
+                    <p>May this year bring you endless joy, success, and beautiful memories.</p>
+                </div>
+                <p class="signature">- With all my love</p>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery-section">
+            <h2 class="section-title fade-in">Beautiful Memories</h2>
+            <div class="gallery-grid">
+                
+                <!-- PHOTO 1 -->
+               <div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu1.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Sweet Moments</h3>
+    </div>
+</div>
+
+                <div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu2.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>My Lovely Boy</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu3.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Cute Boy</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu4.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Waste Fellow</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu10.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Family</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu6.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Funny Guy</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu7.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Shannu</h3>
+    </div>
+</div>
+
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu8.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Cute Memory</h3>
+    </div>
+</div>
+<div class="photo-card fade-in delay-1">
+    <div class="photo placeholder-photo" style="background-image: url('shannupics/shannu5.jpeg');"></div>
+    <div class="photo-overlay">
+        <h3>Sweet Memory</h3>
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Made with ❤️ just for you, Shannu.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
